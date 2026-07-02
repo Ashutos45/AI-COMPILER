@@ -1,0 +1,21 @@
+guidelines:
+  - id: G-001
+    category: "Documentation"
+    title: "Missing Docstrings in Public Functions"
+    description: "All public functions and classes must have docstrings."
+    severity: "High"
+    rule: "Check if def node has a docstring"
+    example: "def my_func():\n    '''This is a docstring.'''\n    pass"
+    recommended_fix: "Add a PEP-257 compliant docstring describing the function's purpose, arguments, and return value."
+    owner: "Core Team"
+    version: "1.0.0"
+  - id: G-002
+    category: "Error Handling"
+    title: "Avoid bare except clauses"
+    description: "Do not use bare except: clauses, catch specific exceptions."
+    severity: "Medium"
+    rule: "Check if except clause has no exception type"
+    example: "try:\n    pass\nexcept Exception as e:\n    pass"
+    recommended_fix: "Catch specific exceptions like ValueError, TypeError, or at least Exception."
+    owner: "Security Team"
+    version: "1.0.0"

@@ -1,0 +1,175 @@
+{
+    "metadata": {
+        "project_name": "Acme Corp Demo",
+        "repository": "demo/bad_code.py",
+        "guideline_version": "1.0.0",
+        "scan_time": "2026-07-01T01:59:25.952853",
+        "files_scanned": 1,
+        "total_violations": 7,
+        "severity_summary": {
+            "High": 5,
+            "Medium": 2,
+            "Low": 0,
+            "Info": 0
+        },
+        "pass_fail_status": "FAILED",
+        "review_duration": "9.32 seconds",
+        "review_version": "1.1.0",
+        "overall_recommendation": "NO - Fix Violations"
+    },
+    "violations": [
+        {
+            "guideline_id": "G-001",
+            "title": null,
+            "severity": "High",
+            "category": "Documentation",
+            "file_name": "demo/bad_code.py",
+            "line_number": 1,
+            "description": "Function 'connect_to_database' is missing a docstring.",
+            "violated_guideline_title": "Use Structured Logging",
+            "reason": "Company standards require all public functions to include documentation.",
+            "recommended_fix": "",
+            "example": "",
+            "confidence_score": 1.0,
+            "ai_commentary": null
+        },
+        {
+            "guideline_id": "G-001",
+            "title": null,
+            "severity": "High",
+            "category": "Documentation",
+            "file_name": "demo/bad_code.py",
+            "line_number": 8,
+            "description": "Function 'SomeBadCamelCase' is missing a docstring.",
+            "violated_guideline_title": "Use Structured Logging",
+            "reason": "Company standards require all public functions to include documentation.",
+            "recommended_fix": "",
+            "example": "",
+            "confidence_score": 1.0,
+            "ai_commentary": null
+        },
+        {
+            "guideline_id": "G-002",
+            "title": null,
+            "severity": "Medium",
+            "category": "Error Handling",
+            "file_name": "demo/bad_code.py",
+            "line_number": 5,
+            "description": "Bare except clause detected.",
+            "violated_guideline_title": "Catch Specific Exceptions",
+            "reason": "Catching all exceptions can mask critical errors and makes debugging harder.",
+            "recommended_fix": "",
+            "example": "",
+            "confidence_score": 1.0,
+            "ai_commentary": null
+        },
+        {
+            "guideline_id": "L-001",
+            "title": "Legacy Pattern Violation: Structured Logging",
+            "severity": "High",
+            "category": "Project Convention",
+            "file_name": "demo/bad_code.py",
+            "line_number": 9,
+            "description": "Used print() instead of the established structured logging.",
+            "violated_guideline_title": "Structured Logging (94% Coverage)",
+            "reason": "Existing production services consistently use logger.",
+            "recommended_fix": "Replace print() with logger.",
+            "example": "Representative File: .\\ai_compiler\\cli\\main.py",
+            "confidence_score": 0.94,
+            "ai_commentary": {
+                "decision": "Confirm Violation",
+                "reasoning": "Simulated AI reasoning: This pattern deviates from established deterministic guidelines and legacy patterns. Proceed with caution.",
+                "evidence": "Simulated evidence: Found print() instead of logger.info().",
+                "referenced_guideline_ids": [
+                    "G-001"
+                ],
+                "referenced_legacy_examples": [
+                    "services/payment_service.py"
+                ],
+                "confidence_score": 0.9,
+                "suggested_improvement": "Please refactor to use the established project patterns."
+            }
+        },
+        {
+            "guideline_id": "L-001",
+            "title": "Legacy Pattern Violation: Structured Logging",
+            "severity": "High",
+            "category": "Project Convention",
+            "file_name": "demo/bad_code.py",
+            "line_number": 4,
+            "description": "Used print() instead of the established structured logging.",
+            "violated_guideline_title": "Structured Logging (94% Coverage)",
+            "reason": "Existing production services consistently use logger.",
+            "recommended_fix": "Replace print() with logger.",
+            "example": "Representative File: .\\ai_compiler\\cli\\main.py",
+            "confidence_score": 0.94,
+            "ai_commentary": {
+                "decision": "Confirm Violation",
+                "reasoning": "Simulated AI reasoning: This pattern deviates from established deterministic guidelines and legacy patterns. Proceed with caution.",
+                "evidence": "Simulated evidence: Found print() instead of logger.info().",
+                "referenced_guideline_ids": [
+                    "G-001"
+                ],
+                "referenced_legacy_examples": [
+                    "services/payment_service.py"
+                ],
+                "confidence_score": 0.9,
+                "suggested_improvement": "Please refactor to use the established project patterns."
+            }
+        },
+        {
+            "guideline_id": "L-001",
+            "title": "Legacy Pattern Violation: Structured Logging",
+            "severity": "High",
+            "category": "Project Convention",
+            "file_name": "demo/bad_code.py",
+            "line_number": 6,
+            "description": "Used print() instead of the established structured logging.",
+            "violated_guideline_title": "Structured Logging (94% Coverage)",
+            "reason": "Existing production services consistently use logger.",
+            "recommended_fix": "Replace print() with logger.",
+            "example": "Representative File: .\\ai_compiler\\cli\\main.py",
+            "confidence_score": 0.94,
+            "ai_commentary": {
+                "decision": "Confirm Violation",
+                "reasoning": "Simulated AI reasoning: This pattern deviates from established deterministic guidelines and legacy patterns. Proceed with caution.",
+                "evidence": "Simulated evidence: Found print() instead of logger.info().",
+                "referenced_guideline_ids": [
+                    "G-001"
+                ],
+                "referenced_legacy_examples": [
+                    "services/payment_service.py"
+                ],
+                "confidence_score": 0.9,
+                "suggested_improvement": "Please refactor to use the established project patterns."
+            }
+        },
+        {
+            "guideline_id": "L-002",
+            "title": "Legacy Pattern Violation: Naming Convention",
+            "severity": "Medium",
+            "category": "Project Convention",
+            "file_name": "demo/bad_code.py",
+            "line_number": 8,
+            "description": "Function 'SomeBadCamelCase' violates the established snake_case naming convention.",
+            "violated_guideline_title": "Naming Convention (100% Coverage)",
+            "reason": "The repository predominantly uses snake_case for functions.",
+            "recommended_fix": "Rename the function to follow snake_case.",
+            "example": "Representative File: .\\temp_test_violating.py",
+            "confidence_score": 1.0,
+            "ai_commentary": {
+                "decision": "Confirm Violation",
+                "reasoning": "Simulated AI reasoning: This pattern deviates from established deterministic guidelines and legacy patterns. Proceed with caution.",
+                "evidence": "Simulated evidence: Found print() instead of logger.info().",
+                "referenced_guideline_ids": [
+                    "G-001"
+                ],
+                "referenced_legacy_examples": [
+                    "services/payment_service.py"
+                ],
+                "confidence_score": 0.9,
+                "suggested_improvement": "Please refactor to use the established project patterns."
+            }
+        }
+    ]
+}

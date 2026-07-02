@@ -1,0 +1,50 @@
+{
+    "logging_style": {
+        "pattern_type": "Structured Logging",
+        "value": "logger",
+        "frequency": 30,
+        "coverage_percentage": 0.94,
+        "confidence": "Very High",
+        "representative_examples": [
+            {
+                "file_path": ".\\ai_compiler\\cli\\main.py",
+                "snippet": "logger.basicConfig(...)",
+                "function_name": null
+            },
+            {
+                "file_path": ".\\ai_compiler\\cli\\main.py",
+                "snippet": "logger.getLogger(...)",
+                "function_name": null
+            },
+            {
+                "file_path": ".\\ai_compiler\\git_integration\\scanner.py",
+                "snippet": "logger.getLogger(...)",
+                "function_name": null
+            }
+        ]
+    },
+    "naming_convention": {
+        "pattern_type": "Naming Convention",
+        "value": "snake_case",
+        "frequency": 31,
+        "coverage_percentage": 1.0,
+        "confidence": "Very High",
+        "representative_examples": [
+            {
+                "file_path": ".\\temp_test_violating.py",
+                "snippet": "def my_func(...):",
+                "function_name": "my_func"
+            },
+            {
+                "file_path": ".\\test_target.py",
+                "snippet": "def this_is_a_bad_function(...):",
+                "function_name": "this_is_a_bad_function"
+            },
+            {
+                "file_path": ".\\ai_compiler\\ast_engine\\python_engine.py",
+                "snippet": "def parse_file(...):",
+                "function_name": "parse_file"
+            }
+        ]
+    }
+}

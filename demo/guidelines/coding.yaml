@@ -1,0 +1,27 @@
+guidelines:
+  - id: G-001
+    title: Use Structured Logging
+    description: Always use the standard logger module instead of print statements for production auditing.
+    category: Maintainability
+    owner: Core Team
+    severity: High
+    version: "1.0"
+    required: true
+
+  - id: G-002
+    title: Catch Specific Exceptions
+    description: Do not use bare except blocks. Always catch specific exceptions.
+    category: Quality
+    owner: Architecture
+    severity: Medium
+    version: "1.0"
+    required: true
+
+  - id: G-003
+    title: No Hardcoded Secrets
+    description: Never commit hardcoded passwords or API keys.
+    category: Security
+    owner: InfoSec
+    severity: Critical
+    version: "1.0"
+    required: true
